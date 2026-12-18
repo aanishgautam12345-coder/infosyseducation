@@ -147,6 +147,9 @@ const Footer = () => {
             </p>
           </div>
         </div>
+        <p className="text-light text-center mb-0 mt-3 small opacity-75">
+          Developed by Anish Gautam
+        </p>
       </div>
     </footer>
   );
